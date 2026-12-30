@@ -1,5 +1,4 @@
 # HMD Global/Nokia
-
 - Verdict: **🍅 Just terrible!**
 
 ## HMD
@@ -7,6 +6,8 @@
 It is not possible to officially unlock most HMD/Nokia phones. However, according to Hikari Calyx, the HMD Fusion series [is unlockable][fusion-unlock]. It's unknown if this is just a mistake from HMD or if HMD is planning on introducing bootloader unlocks.
 
 Some early HMD-era Nokia devices can be unlocked by md5 hashing the serial number, running `fastboot oem key YOUR_MD5_SUM` in Fastboot mode, then `fastboot flashing unlock`.
+
+Later models have no known unlock method. The Nokia XR20 (2021) is outside the early-model md5 method and the pre-2019 Hikari Calyx service window.
 
 ### Unofficial Unlock
 
@@ -29,6 +30,6 @@ Windows Phone info by [Ivy / Lost-Entrepreneur439](https://github.com/Lost-Entre
 Updated info provided by [Hikari Calyx](https://github.com/HikariCalyx).<br/>
 Authored by [zenfyr](https://zenfyr.dev).
 
-[hikari-service]:https://hikaricalyx.com/request-bootloader-unlock
-[hikari-abl]:https://fih-firmware.hikaricalyx.com/protoabl/
-[fusion-unlock]:https://fixupx.com/Hikari_Calyx/status/1932739593385976145
+[hikari-service]: https://hikaricalyx.com/request-bootloader-unlock
+[hikari-abl]: https://fih-firmware.hikaricalyx.com/protoabl/
+[fusion-unlock]: https://fixupx.com/Hikari_Calyx/status/1932739593385976145
